@@ -1,16 +1,17 @@
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaEnvelope, FaPhone } from "react-icons/fa";
+import { personalInfo } from "../data/portfolio";
 
 export default function Footer() {
   const socialLinks = [
     {
       icon: FaLinkedin,
-      href: "https://www.linkedin.com/in/jia-ayo/",
+      href: personalInfo.social.linkedin,
       label: "LinkedIn",
     },
-    { icon: FaGithub, href: "https://github.com", label: "GitHub" },
-    { icon: FaEnvelope, href: "mailto:milkjia11@gmail.com", label: "Email" },
-    { icon: FaPhone, href: "tel:+2348084358769", label: "Phone" },
+    { icon: FaGithub, href: personalInfo.social.github, label: "GitHub" },
+    { icon: FaEnvelope, href: `mailto:${personalInfo.email}`, label: "Email" },
+    { icon: FaPhone, href: `tel:${personalInfo.phone}`, label: "Phone" },
   ];
 
   return (

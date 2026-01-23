@@ -8,9 +8,9 @@ export const personalInfo = {
   location: "Nigeria",
   bio: "Visionary software engineer specializing in blockchain, full-stack development, and team leadership. Passionate about building scalable solutions and leading high-performing teams.",
   social: {
-    github: "jia-ayo",
-    twitter: "jia_ayo",
-    linkedin: "jia-ayo",
+    github: "https://github.com/jia-ayo",
+    x: "https://x.com/jia_ayo",
+    linkedin: "https://www.linkedin.com/in/jia-ayo/",
     discord: "jia_ayo",
   },
   summary:
@@ -20,25 +20,11 @@ export const personalInfo = {
 export const experience = [
   {
     id: 1,
-    position: "Software Developer",
-    company: "BreezyMotion",
-    date: "Oct 2024 - Present",
-    type: "Volunteer",
-    link: "https://breeezymotion.com",
-    highlights: [
-      "Engineered and deployed website architecture with modern server actions",
-      "Designed scalable AWS S3 data storage system",
-      "Led SEO optimization initiatives for top-ranking visibility",
-    ],
-    skills: ["AWS", "MongoDB", "Next.js", "Tailwind CSS", "Zoho"],
-  },
-  {
-    id: 2,
     position: "Software Engineer | Team Lead",
     company: "Toronet",
     date: "Jan 2024 - Present",
     type: "Full-time",
-    link: "https://toronet.org",
+    link: "http://payments.connectw.com/",
     highlights: [
       "Spearheaded smart contract deployment infrastructure on Toronet blockchain",
       "Built automated deployer tool reducing deployment time significantly",
@@ -56,12 +42,26 @@ export const experience = [
     ],
   },
   {
+    id: 2,
+    position: "Software Developer",
+    company: "BreezyMotion",
+    date: "Oct 2024 - Present",
+    type: "Volunteer",
+    link: "https://breeezymotion.com",
+    highlights: [
+      "Engineered and deployed website architecture with modern server actions",
+      "Designed scalable AWS S3 data storage system",
+      "Led SEO optimization initiatives for top-ranking visibility",
+    ],
+    skills: ["AWS", "MongoDB", "Next.js", "Tailwind CSS", "Zoho"],
+  },
+  {
     id: 3,
     position: "Back-end Developer | Team Lead",
     company: "Intercomswitch",
     date: "Nov 2025 - Jan 2026",
     type: "Freelance",
-    link: "https://intercomswitch.com",
+    link: "https://shop.intercomswitch.ng/",
     highlights: [
       "Managed cross-functional team of frontend engineers and designers",
       "Developed and integrated RESTful APIs using Next.js",
@@ -76,7 +76,7 @@ export const experience = [
     company: "Polkavue",
     date: "Oct 2025 - Nov 2025",
     type: "Contract",
-    link: "https://polkavue.io",
+    link: "https://master.d1o3yt2ja3d7fr.amplifyapp.com/",
     highlights: [
       "Developed smart contracts for decentralized prediction marketplace",
       "Built blockchain integration layer using Typink and Dedot",
@@ -91,7 +91,7 @@ export const experience = [
     company: "Ballotchain",
     date: "Aug 2024 - Jul 2025",
     type: "Full-time",
-    link: "https://ballotchain.io",
+    link: "https://www.ballotchain.com",
     highlights: [
       "Led cross-functional development team for strategic project delivery",
       "Created and managed backend infrastructure with custom APIs",
@@ -105,7 +105,7 @@ export const experience = [
     company: "Fortuna",
     date: "Mar 2024 - May 2024",
     type: "Contract",
-    link: "https://fortuna.io",
+    link: "https://fortunas-wheel.vercel.app/",
     highlights: [
       "Led NFT setup on blockchain with precision",
       "Developed reliable Solana smart contract for SOL allocation",
@@ -119,7 +119,7 @@ export const experience = [
     company: "Radius Bet",
     date: "Aug 2023 - Sep 2023",
     type: "Contract",
-    link: "https://radiusbet.com",
+    link: "https://rad-rho.vercel.app/",
     highlights: [
       "Developed DApp integrating ERC20 token for betting",
       "Responsible for frontend UI, logic, and smart contracts",
@@ -202,6 +202,7 @@ export const skills = [
       "Prisma",
       "API Design",
       "Database Management",
+      "Rust",
     ],
     projects: [
       "Intercomswitch APIs",

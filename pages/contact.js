@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import {
   FaGithub,
   FaLinkedin,
-  FaTwitter,
+  FaXTwitter,
   FaEnvelope,
   FaDiscord,
 } from "react-icons/fa";
@@ -16,6 +16,7 @@ import {
   SlideInFromLeft,
   SlideInFromRight,
 } from "../components/animations";
+import { MovingBorder } from "../components/MovingBorder";
 import { personalInfo } from "../data/portfolio";
 
 export default function Contact() {
@@ -71,93 +72,95 @@ export default function Contact() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
               {/* Contact Form */}
               <SlideInFromLeft>
-                <div className="glass rounded-lg p-8">
-                  <h2 className="text-3xl font-bold mb-8 text-gradient">
-                    Send me a message
-                  </h2>
+                <MovingBorder className="rounded-lg overflow-hidden">
+                  <div className="glass rounded-lg p-8">
+                    <h2 className="text-3xl font-bold mb-8 text-gradient">
+                      Send me a message
+                    </h2>
 
-                  {submitted && (
-                    <motion.div
-                      initial={{ opacity: 0, y: -10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0 }}
-                      className="mb-6 p-4 bg-green-500/20 border border-green-500/50 text-green-300 rounded-lg text-center"
-                    >
-                      ✓ Message sent successfully! I'll get back to you soon.
-                    </motion.div>
-                  )}
+                    {submitted && (
+                      <motion.div
+                        initial={{ opacity: 0, y: -10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0 }}
+                        className="mb-6 p-4 bg-green-500/20 border border-green-500/50 text-green-300 rounded-lg text-center"
+                      >
+                        ✓ Message sent successfully! I'll get back to you soon.
+                      </motion.div>
+                    )}
 
-                  <form onSubmit={handleSubmit} className="space-y-6">
-                    <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
-                        Name
-                      </label>
-                      <input
-                        type="text"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all"
-                        placeholder="Your name"
-                      />
-                    </div>
+                    <form onSubmit={handleSubmit} className="space-y-6">
+                      <div>
+                        <label className="block text-sm font-semibold text-gray-300 mb-2">
+                          Name
+                        </label>
+                        <input
+                          type="text"
+                          name="name"
+                          value={formData.name}
+                          onChange={handleChange}
+                          required
+                          className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all"
+                          placeholder="Your name"
+                        />
+                      </div>
 
-                    <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
-                        Email
-                      </label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all"
-                        placeholder="your@email.com"
-                      />
-                    </div>
+                      <div>
+                        <label className="block text-sm font-semibold text-gray-300 mb-2">
+                          Email
+                        </label>
+                        <input
+                          type="email"
+                          name="email"
+                          value={formData.email}
+                          onChange={handleChange}
+                          required
+                          className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all"
+                          placeholder="your@email.com"
+                        />
+                      </div>
 
-                    <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
-                        Subject
-                      </label>
-                      <input
-                        type="text"
-                        name="subject"
-                        value={formData.subject}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all"
-                        placeholder="What's this about?"
-                      />
-                    </div>
+                      <div>
+                        <label className="block text-sm font-semibold text-gray-300 mb-2">
+                          Subject
+                        </label>
+                        <input
+                          type="text"
+                          name="subject"
+                          value={formData.subject}
+                          onChange={handleChange}
+                          required
+                          className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all"
+                          placeholder="What's this about?"
+                        />
+                      </div>
 
-                    <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
-                        Message
-                      </label>
-                      <textarea
-                        name="message"
-                        value={formData.message}
-                        onChange={handleChange}
-                        required
-                        rows="6"
-                        className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all resize-none"
-                        placeholder="Tell me more..."
-                      ></textarea>
-                    </div>
+                      <div>
+                        <label className="block text-sm font-semibold text-gray-300 mb-2">
+                          Message
+                        </label>
+                        <textarea
+                          name="message"
+                          value={formData.message}
+                          onChange={handleChange}
+                          required
+                          rows="6"
+                          className="w-full px-4 py-3 bg-dark-card border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition-all resize-none"
+                          placeholder="Tell me more..."
+                        ></textarea>
+                      </div>
 
-                    <motion.button
-                      type="submit"
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="w-full px-6 py-4 bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-bold rounded-lg hover:shadow-lg hover:shadow-cyan-500/50 transition-all"
-                    >
-                      Send Message
-                    </motion.button>
-                  </form>
-                </div>
+                      <motion.button
+                        type="submit"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="w-full px-6 py-4 bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-bold rounded-lg hover:shadow-lg hover:shadow-cyan-500/50 transition-all"
+                      >
+                        Send Message
+                      </motion.button>
+                    </form>
+                  </div>
+                </MovingBorder>
               </SlideInFromLeft>
 
               {/* Contact Info */}
@@ -219,7 +222,7 @@ export default function Contact() {
 
                     <div className="grid grid-cols-2 gap-4">
                       <motion.a
-                        href={`https://github.com/${personalInfo.social.github}`}
+                        href={personalInfo.social.github}
                         target="_blank"
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.1, y: -5 }}
@@ -233,7 +236,7 @@ export default function Contact() {
                       </motion.a>
 
                       <motion.a
-                        href={`https://linkedin.com/in/${personalInfo.social.linkedin}`}
+                        href={personalInfo.social.linkedin}
                         target="_blank"
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.1, y: -5 }}
@@ -247,16 +250,16 @@ export default function Contact() {
                       </motion.a>
 
                       <motion.a
-                        href={`https://twitter.com/${personalInfo.social.twitter}`}
+                        href={personalInfo.social.x}
                         target="_blank"
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.1, y: -5 }}
                         whileTap={{ scale: 0.95 }}
                         className="flex items-center justify-center gap-2 p-4 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-lg hover:from-cyan-500/20 hover:to-blue-500/20 transition-all"
                       >
-                        <FaTwitter className="text-2xl text-cyan-400" />
+                        <FaXTwitter className="text-2xl text-cyan-400" />
                         <span className="font-semibold text-gray-300">
-                          Twitter
+                          X
                         </span>
                       </motion.a>
 
