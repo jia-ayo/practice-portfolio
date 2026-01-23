@@ -5,6 +5,7 @@ A breathtaking, futuristic portfolio website built with cutting-edge technologie
 ## ✨ Design Highlights
 
 ### Advanced UI Components
+
 - **GlareCard**: Smooth glare effect that follows your mouse on hover
 - **FocusCards**: Interactive card focus system with blur effects
 - **Moving Border**: Animated gradient borders that dance around cards
@@ -18,6 +19,7 @@ A breathtaking, futuristic portfolio website built with cutting-edge technologie
 ### Pages & Features
 
 #### 🏠 Home Page
+
 - Hero section with floating profile image and glow effects
 - Animated CTA buttons with moving borders
 - Particle background animation
@@ -27,6 +29,7 @@ A breathtaking, futuristic portfolio website built with cutting-edge technologie
 - Smooth scroll indicators
 
 #### 💼 Experience Page
+
 - Timeline view of 10 professional positions
 - Glare card effects on hover
 - Moving border animations around each position
@@ -35,6 +38,7 @@ A breathtaking, futuristic portfolio website built with cutting-edge technologie
 - Skill badges with smooth transitions
 
 #### 🎯 Skills Page
+
 - 6 skill categories with featured projects
 - Glare cards with corner accent effects
 - Moving borders with randomized animation speeds
@@ -43,6 +47,7 @@ A breathtaking, futuristic portfolio website built with cutting-edge technologie
 - Particle background for depth
 
 #### ✉️ Contact & About Pages
+
 - Clean contact form and contact information
 - Social media links (GitHub, LinkedIn, X, Discord)
 - Personal bio and professional summary

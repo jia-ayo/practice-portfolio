@@ -258,9 +258,7 @@ export default function Contact() {
                         className="flex items-center justify-center gap-2 p-4 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-lg hover:from-cyan-500/20 hover:to-blue-500/20 transition-all"
                       >
                         <FaXTwitter className="text-2xl text-cyan-400" />
-                        <span className="font-semibold text-gray-300">
-                          X
-                        </span>
+                        <span className="font-semibold text-gray-300">X</span>
                       </motion.a>
 
                       <motion.a
