@@ -2,13 +2,7 @@ import Head from "next/head";
 import Image from "next/image";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import {
-  FaGithub,
-  FaLinkedin,
-  FaXTwitter,
-  FaEnvelope,
-  FaDiscord,
-} from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaDiscord } from "react-icons/fa";
 import Navigation from "../components/Navigation";
 import Footer from "../components/Footer";
 import {
@@ -257,7 +251,9 @@ export default function Contact() {
                         whileTap={{ scale: 0.95 }}
                         className="flex items-center justify-center gap-2 p-4 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-lg hover:from-cyan-500/20 hover:to-blue-500/20 transition-all"
                       >
-                        <FaXTwitter className="text-2xl text-cyan-400" />
+                        <span className="text-2xl font-bold text-cyan-400">
+                          𝕏
+                        </span>
                         <span className="font-semibold text-gray-300">X</span>
                       </motion.a>
 
@@ -272,20 +268,6 @@ export default function Contact() {
                         <FaDiscord className="text-2xl text-cyan-400" />
                         <span className="font-semibold text-gray-300">
                           Discord
-                        </span>
-                      </motion.a>
-
-                      <motion.a
-                        href={personalInfo.social.portfolio}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        whileHover={{ scale: 1.1, y: -5 }}
-                        whileTap={{ scale: 0.95 }}
-                        className="flex items-center justify-center gap-2 p-4 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-lg hover:from-cyan-500/20 hover:to-blue-500/20 transition-all"
-                      >
-                        <span className="text-2xl">🔗</span>
-                        <span className="font-semibold text-gray-300">
-                          Portfolio
                         </span>
                       </motion.a>
                     </div>
