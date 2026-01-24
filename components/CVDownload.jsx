@@ -71,7 +71,10 @@ export const CVDownload = () => {
           <span className="hidden sm:inline">Download CV</span>
         </motion.button>
       )}
-      <CVContent />
+      {/* CV Content hidden from view but available for PDF */}
+      <div style={{ display: "none" }}>
+        <CVContent />
+      </div>
     </div>
   );
 };
