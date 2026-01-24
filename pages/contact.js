@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaEnvelope, FaDiscord } from "react-icons/fa";
 import Navigation from "../components/Navigation";
 import Footer from "../components/Footer";
+import { CVDownload } from "../components/CVDownload";
 import {
   FadeInUp,
   SlideInFromLeft,
@@ -318,6 +319,7 @@ export default function Contact() {
         </section>
       </main>
 
+      <CVDownload />
       <Footer />
     </>
   );

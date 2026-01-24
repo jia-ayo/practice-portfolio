@@ -18,6 +18,7 @@ import { TextGenerateEffect } from "../components/TextGenerateEffect";
 import { MovingBorder } from "../components/MovingBorder";
 import { AuroraBackground } from "../components/AuroraBackground";
 import { HeroHighlight, BentoCard } from "../components/AdvancedUI";
+import { CVDownload } from "../components/CVDownload";
 import {
   ParticleBackground,
   OrbitingElements,
@@ -436,6 +437,7 @@ export default function Home() {
         </section>
       </main>
 
+      <CVDownload />
       <Footer />
     </>
   );
