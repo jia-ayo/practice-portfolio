@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion, useScroll, useSpring } from "framer-motion";
-import { EASE_OUT } from "./utils";
+import { CV_URL, EASE_OUT } from "./utils";
 
 const LINKS = [
   { id: "origin", label: "Origin" },
@@ -60,9 +60,14 @@ export default function Nav({ ready }) {
             </a>
           ))}
         </nav>
-        <a href="#contact" className="btn btn--small">
-          Let&apos;s talk
-        </a>
+        <div className="nav__actions">
+          <a href={CV_URL} download="Joshua-Ilori-CV.pdf" className="btn btn--small btn--ghost">
+            CV <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#contact" className="btn btn--small">
+            Let&apos;s talk
+          </a>
+        </div>
       </motion.header>
     </>
   );

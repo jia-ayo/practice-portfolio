@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { AnimatePresence, motion, useMotionValue, useSpring } from "framer-motion";
 import { personalInfo } from "../../data/portfolio";
 import { ChapterHead } from "./Origin";
-import { EASE_OUT, useLagosTime } from "./utils";
+import { CV_URL, EASE_OUT, useLagosTime } from "./utils";
 
 function Magnetic({ children, className, ...props }) {
   const ref = useRef(null);
@@ -89,6 +89,9 @@ export default function Contact() {
           </Magnetic>
           <a className="btn btn--ghost" href={`mailto:${personalInfo.email}`}>
             Open mail app ↗
+          </a>
+          <a className="btn btn--ghost" href={CV_URL} download="Joshua-Ilori-CV.pdf">
+            Download CV ↓ <span className="btn__meta mono">PDF · 13 KB</span>
           </a>
         </div>
 

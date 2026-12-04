@@ -207,6 +207,8 @@ html:has(.story) ::-webkit-scrollbar-thumb { background: #2a2a2e; }
   backdrop-filter: blur(14px) saturate(140%);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
 }
+.nav__actions { display: flex; gap: 6px; }
+.btn__meta { color: var(--muted); font-size: 10px; margin-left: 4px; }
 .nav__logo { display: flex; align-items: center; gap: 4px; font-size: 26px; line-height: 1; }
 .nav__logo-dot { width: 5px; height: 5px; background: var(--ember); border-radius: 1px; margin-top: 8px; }
 .nav__links { display: flex; gap: 4px; }

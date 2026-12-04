@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "cv": "node scripts/generate-cv.mjs",
+    "prebuild": "node scripts/generate-cv.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
