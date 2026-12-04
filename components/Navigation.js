@@ -45,17 +45,17 @@ export default function Navigation() {
           <div className="hidden md:flex items-center gap-1">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
-                <motion.a
+                <motion.span
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                  className={`inline-block px-4 py-2 rounded-lg font-medium transition-colors ${
                     isActive(item.href)
                       ? "bg-cyan-500/20 text-cyan-400"
                       : "text-gray-300 hover:text-cyan-400 hover:bg-cyan-500/10"
                   }`}
                 >
                   {item.label}
-                </motion.a>
+                </motion.span>
               </Link>
             ))}
           </div>
@@ -79,7 +79,7 @@ export default function Navigation() {
           <div className="flex flex-col gap-2 pb-4">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
-                <motion.a
+                <motion.span
                   onClick={() => setIsOpen(false)}
                   className={`block px-4 py-2 rounded-lg font-medium ${
                     isActive(item.href)
@@ -88,7 +88,7 @@ export default function Navigation() {
                   }`}
                 >
                   {item.label}
-                </motion.a>
+                </motion.span>
               </Link>
             ))}
           </div>

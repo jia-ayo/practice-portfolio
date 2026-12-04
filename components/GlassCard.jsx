@@ -28,12 +28,12 @@ export default function GlassCard({
       <p className="text-gray-400 text-sm leading-relaxed">{description}</p>
       {link && (
         <Link href={link}>
-          <motion.a
+          <motion.span
             className="inline-block mt-4 text-primary hover:text-accent transition-colors font-semibold"
             whileHover={{ x: 5 }}
           >
             Learn More →
-          </motion.a>
+          </motion.span>
         </Link>
       )}
     </motion.div>

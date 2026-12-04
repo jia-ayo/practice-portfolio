@@ -66,12 +66,12 @@ export default function Navbar() {
                 animate="visible"
               >
                 <Link href={item.href}>
-                  <motion.a
+                  <motion.span
                     whileHover={{ color: "#00ff41", scale: 1.05 }}
-                    className="text-gray-300 hover:text-primary transition-colors"
+                    className="inline-block text-gray-300 hover:text-primary transition-colors"
                   >
                     {item.name}
-                  </motion.a>
+                  </motion.span>
                 </Link>
               </motion.div>
             ))}
@@ -101,13 +101,13 @@ export default function Navbar() {
           <div className="px-2 pt-2 pb-3 space-y-1">
             {menuItems.map((item) => (
               <Link key={item.name} href={item.href}>
-                <motion.a
+                <motion.span
                   whileHover={{ x: 10 }}
                   onClick={() => setIsOpen(false)}
                   className="block px-3 py-2 rounded-md text-gray-300 hover:text-primary hover:bg-dark-card transition-all"
                 >
                   {item.name}
-                </motion.a>
+                </motion.span>
               </Link>
             ))}
           </div>
