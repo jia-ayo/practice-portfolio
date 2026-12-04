@@ -19,6 +19,20 @@ export const personalInfo = {
 
 export const experience = [
   {
+    id: 11,
+    position: "Systems Architect | Head of Engineering",
+    company: "Pantech Dynamics",
+    date: "Sep 2026 - Present",
+    type: "Full-time",
+    link: "https://www.pantechdynamics.com/",
+    highlights: [
+      "Architected the Pantech cloud platform: managed Kubernetes, agentic VMs, object storage and KVM orchestration",
+      "Work on the developer tools: CLI, Terraform provider, MCP server and Go, Python and JS SDKs",
+      "Lead the engineering team across the console, admin tools, docs and status pages",
+    ],
+    skills: ["Go", "Kubernetes", "KVM", "Terraform", "TypeScript", "Team leadership"],
+  },
+  {
     id: 1,
     position: "Software Engineer | Team Lead",
     company: "Toronet",
@@ -45,7 +59,7 @@ export const experience = [
     id: 2,
     position: "Software Developer",
     company: "BreezyMotion",
-    date: "Oct 2024 - Present",
+    date: "Oct 2024 - Sep 2025",
     type: "Volunteer",
     link: "https://breeezymotion.com",
     highlights: [
@@ -58,7 +72,7 @@ export const experience = [
   {
     id: 3,
     position: "Back-end Developer | Team Lead",
-    company: "Intercomswitch",
+    company: "Intercomswitch Investment Limited",
     date: "Nov 2025 - Jan 2026",
     type: "Freelance",
     link: "https://shop.intercomswitch.ng/",
